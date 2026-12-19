@@ -22,6 +22,6 @@
 document.getElementById('year').textContent=new Date().getFullYear();
 // Keep your current organizer WhatsApp number here: country code + 10 digits, no + sign or spaces.
 // Example format only: '91XXXXXXXXXX'
-const ORGANIZER_WHATSAPP='91XXXXXXXXXX';
+const ORGANIZER_WHATSAPP='919335261063';
 document.getElementById('regForm').addEventListener('submit',function(e){e.preventDefault();const v=id=>document.getElementById(id).value.trim();const phone=v('captainPhone');if(!/^[0-9]{10}$/.test(phone)){alert('Please enter a valid 10-digit captain WhatsApp number.');return;}if(ORGANIZER_WHATSAPP==='91XXXXXXXXXX'){const t=document.getElementById('toast');t.textContent='Organizer WhatsApp number is not configured yet. Add it in the website code before publishing.';t.style.display='block';return;}const lines=['BUNDELKHANDI ESPORTS — BGMI SQUAD REGISTRATION','Team: '+v('team'),'Captain: '+v('captain'),'Captain WhatsApp: '+phone,'Player 2: '+v('p2'),'Player 3: '+v('p3'),'Player 4: '+v('p4'),'Substitute: '+v('sub'),'City/District: '+v('city'),'Format: BGMI Squad (4+1)','Note: Please confirm tournament schedule, fee, slots and rules.'];const url='https://wa.me/'+ORGANIZER_WHATSAPP+'?text='+encodeURIComponent(lines.join('\n'));window.open(url,'_blank','noopener');});
 </script></body></html>
