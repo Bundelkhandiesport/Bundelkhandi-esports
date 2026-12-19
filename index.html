@@ -19,6 +19,6 @@
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 // Replace 91XXXXXXXXXX with the official organizer WhatsApp number (country code + number, digits only).
-const ORGANIZER_WHATSAPP='91XXXXXXXXXX';
+const ORGANIZER_WHATSAPP='919335261063';
 document.getElementById('regForm').addEventListener('submit',function(e){e.preventDefault();const player=document.getElementById('player').value.trim(),game=document.getElementById('game').value,contact=document.getElementById('contact').value.trim(),city=document.getElementById('city').value.trim();if(!/^[0-9]{10}$/.test(contact)){alert('Please enter a valid 10-digit WhatsApp number.');return;}if(ORGANIZER_WHATSAPP==='91XXXXXXXXXX'){document.getElementById('toast').style.display='block';return;}const msg=`Bundelkhandi Esports registration interest%0APlayer/Team: ${encodeURIComponent(player)}%0AGame: ${encodeURIComponent(game)}%0AWhatsApp: ${encodeURIComponent(contact)}%0ACity: ${encodeURIComponent(city)}`;window.open(`https://wa.me/${ORGANIZER_WHATSAPP}?text=${msg}`,'_blank');});
 </script></body></html>
